@@ -46,7 +46,7 @@ class ExponentPushToken(str):
 def dispatchGenSchema(gschema: GenSchema , targets : list ,  scheduled_at : int):
     try:
 
-        url = f"http://localhost:{os.environ["DISPATCHER_PORT"]}/campaign"
+        url = f"https://pigeon-dispatcher.onetincan.me/campaign"
         #print(url , os.environ)
         payload = json.dumps({
         "scheduled_at": scheduled_at,

@@ -74,8 +74,8 @@ function withErrorBoundaryProps(ErrorBoundary3) {
 }
 const stylesheet = "/assets/app-BzW_dyZB.css";
 const pigeonLogo = "/assets/pigeon-ClkBbliK.png";
-const DISPATCHER_URL = "https://pigeon-dispatcher.onetincan.tech";
-const SCHEMA_ENGINE_URL = "https://pigeon-schema-engine.onetincan.tech";
+const DISPATCHER_URL = "https://pigeon-dispatcher.onetincan.me";
+const SCHEMA_ENGINE_URL = "https://pigeon-schema-engine.onetincan.me";
 const DISPATCHER_AUTH_TOKEN = "nil";
 const SCHEMA_ENGINE_AUTH_TOKEN = "nil";
 const cfg = {
