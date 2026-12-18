@@ -1,4 +1,4 @@
-Find my project blog [here](https://onetincan.tech/posts/pigeon/)
+Find my project blog [here](https://onetincan.me/posts/pigeon/)
 
 
 
